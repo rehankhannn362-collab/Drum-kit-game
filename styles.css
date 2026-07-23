@@ -1,13 +1,14 @@
 body {
   text-align: center;
   background-color: #283149;
+  background-image: url(./images/drumback.jpg);
 }
 
 h1 {
-  font-size: 5rem;
+  font-size: 6rem;
   color: #DBEDF3;
   font-family: "Arvo", cursive;
-  text-shadow: 3px 0 #DA0463;
+  text-shadow: 4px 0px 10px #DA0463;
 
 }
 
@@ -17,37 +18,36 @@ footer {
 }
 
 .w {
-  background-image: url(./images/crash.png);
-  background-size: cover;
-}
-
-.a {
-  background-image: url(./images/kick.png);
-  background-size: cover;
-}
-
-.s {
-  background-image: url(./images/snare.png);
-  background-size: cover;
-}
-
-.d {
   background-image: url(./images/tom1.png);
   background-size: cover;
 }
 
-.j {
+.a {
   background-image: url(./images/tom2.png);
-  background-size: cover;  
+  background-size: cover;
 }
 
-.k {
+.s {
   background-image: url(./images/tom3.png);
   background-size: cover;
 }
 
-.l {
+.d {
   background-image: url(./images/tom4.png);
+  background-size: cover;
+}
+
+.j {
+  background-image: url(./images/crash.png);
+}
+
+.k {
+  background-image: url(./images/snare.png);
+  background-size: cover;
+}
+
+.l {
+  background-image: url(./images/kick.png);
   background-size: cover;
 }
 
@@ -61,8 +61,8 @@ footer {
 }
 
 .pressed {
-  box-shadow: 0 3px 4px 0 #DBEDF3;
-  opacity: 0.5;
+  box-shadow: 0px 0px 10px 5px red;
+  transform: scale(1.05);
 }
 
 .red {
@@ -71,7 +71,7 @@ footer {
 
 .drum {
   outline: none;
-  border: 10px solid #404B69;
+  border: 10px solid #3e201e;
   font-size: 5rem;
   font-family: 'Arvo', cursive;
   line-height: 2;
@@ -85,8 +85,10 @@ footer {
   text-align: center;
   margin: 10px;
   background-color: white;
+  transition: all 0.15s ease;
 }
-.drum :hover{
-  box-shadow: 0px 0px 0px 20px red;
+.drum:hover{
+  box-shadow: 0px 0px 10px 5px red;
   cursor: pointer;
+  transform: scale(1.05);
 }
